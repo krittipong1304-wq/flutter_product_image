@@ -102,7 +102,7 @@ class _AddProductPageState extends State<AddProductPage> {
     var response = await request.send();
     var responseData = await response.stream.bytesToString();
 
-    final data = json.decode(responseData); 
+    final data = json.decode(responseData);
 
     if (data["success"] == true) {
 
